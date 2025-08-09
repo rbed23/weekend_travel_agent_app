@@ -1,0 +1,9 @@
+# dirs
+.idea/
+venv/
+
+# types
+
+# files
+.env
+test_agent.py
